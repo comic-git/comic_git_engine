@@ -18,7 +18,7 @@ class SftpConfig:
     exclusions: tuple[str, ...]
 
     @classmethod
-    def from_environment(cls, env) -> SftpConfig:
+    def from_environment(cls, env) -> "SftpConfig":
         host = env.get("SFTP_HOST", "")
         port = env.get("SFTP_PORT", "22")
         remote = env.get("SFTP_REMOTE_DIR", "").rstrip("/")
